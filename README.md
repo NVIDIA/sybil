@@ -7,7 +7,7 @@ It is comprised of:
 - A command line interface to interact with the sybil server and manage credentials: `sybil`
 - A [SPANK](https://slurm.schedmd.com/spank.html) plugin that integrates with the [Slurm](https://slurm.schedmd.com) workload manager to forward and retrieve credentials as part of the job lifecycle
 
-When used together, this enables the use of Kerberos inside traditional HPC infrastructure and allow services which provide their own authentication mechanism to work within a Keberized environment.  
+When used together, this enables the use of Kerberos inside traditional HPC infrastructure and allow services which provide their own authentication mechanism to work within a Kerberized environment.  
 For example, a CI/CD agent can leverage this to submit pipelines on behalf of a user authenticated outside of the Kerberos realm (e.g. OIDC, SAML).
 
 This project relies among other things on [GSSAPI](https://datatracker.ietf.org/doc/html/rfc2743) and the [Microsoft S4U protocol extensions](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-sfu/3bff5864-8135-400e-bdd9-33b552051d94).
